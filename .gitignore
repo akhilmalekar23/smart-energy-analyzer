@@ -1,0 +1,15 @@
+# ENV FILE
+.env
+
+# PYTHON CACHE
+__pycache__/
+*.pyc
+
+# VENV
+venv/
+
+# VS CODE
+.vscode/
+
+# SYSTEM FILES
+.DS_Store

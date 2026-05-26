@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Energy Analyzer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>⚡ Smart Energy Analyzer</h1>
+
+    <!-- ================= LOGIN ================= -->
+
+    <div class="card" id="loginBox">
+
+        <h2>Login</h2>
+
+        <input type="email"
+               id="loginEmail"
+               placeholder="Enter Email">
+
+        <input type="password"
+               id="loginPassword"
+               placeholder="Enter Password">
+
+        <button onclick="login()">Login</button>
+
+        <p onclick="showSignup()"
+           style="cursor:pointer; color:red;">
+
+            Don't have account? Signup
+
+        </p>
+
+    </div>
+
+    <!-- ================= SIGNUP ================= -->
+
+    <div class="card"
+         id="signupBox"
+         style="display:none;">
+
+        <h2>Signup</h2>
+
+        <input type="text"
+               id="signupName"
+               placeholder="Enter Name">
+
+        <input type="email"
+               id="signupEmail"
+               placeholder="Enter Email">
+
+        <input type="password"
+               id="signupPassword"
+               placeholder="Enter Password">
+
+        <button onclick="signup()">Signup</button>
+
+        <p onclick="showLogin()"
+           style="cursor:pointer; color:red;">
+
+            Already have account? Login
+
+        </p>
+
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <div id="navBar"
+         style="display:none;">
+
+        <button onclick="showDashboard()">
+            🏠 Dashboard
+        </button>
+
+        <button onclick="showMyProfile()">
+            👤 My Profile
+        </button>
+
+        <button onclick="logout()">
+            🚪 Logout
+        </button>
+
+    </div>
+
+    <!-- ================= MAIN APP ================= -->
+
+    <div id="appBox"
+         style="display:none;">
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <div id="dashboardSection">
+
+            <div class="card">
+
+                <h2>Energy Usage Analysis</h2>
+
+                <input type="text"
+                       id="user_id"
+                       readonly>
+
+                <input type="number"
+                       id="units"
+                       placeholder="Enter Total Units">
+
+                <button onclick="calculateEnergy()">
+                    Calculate Bill
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Usage Result</h2>
+
+                <div id="result"></div>
+
+            </div>
+
+            <!-- ================= BILL HISTORY ================= -->
+            <div class="card">
+                <h2>📋 Bill History (Last 10)</h2>
+                <div id="historyList"><p>No history yet.</p></div>
+            </div>
+
+        </div>
+
+        <!-- ================= PROFILE CREATION ================= -->
+
+        <div id="profileSection"
+             style="display:none;">
+
+            <div class="card">
+
+                <h2>Complete Your Profile</h2>
+
+                <input type="text"
+                       id="profileName"
+                       placeholder="Enter Name">
+
+                <select id="house_type">
+
+                    <option value="">Select House Type</option>
+
+                    <option value="1BHK">1BHK</option>
+
+                    <option value="2BHK">2BHK</option>
+
+                    <option value="3BHK">3BHK</option>
+
+                    <option value="Villa">Villa</option>
+
+                </select>
+
+                <input type="number"
+                       id="members"
+                       placeholder="Total Members">
+
+                <h3>Select Appliances</h3>
+
+                <div id="appliances"></div>
+
+                <button onclick="createProfile()">
+                    Save Profile
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ================= MY PROFILE ================= -->
+
+        <div id="myProfileSection"
+             style="display:none;">
+
+            <!-- USER DETAILS -->
+
+            <div class="card">
+
+                <h2>My Details</h2>
+
+                <div id="profileData"></div>
+
+            </div>
+
+            <!-- NEW MEMBER -->
+
+            <div class="card">
+
+                <h2>New Member Detection</h2>
+
+                <input type="text"
+                       id="newMemberName"
+                       placeholder="Member Name">
+
+                <input type="number"
+                       id="daysStayed"
+                       placeholder="Days Stayed">
+
+                <button onclick="addMember()">
+                    Add Member
+                </button>
+
+                <div id="memberList"></div>
+
+            </div>
+
+            <!-- NEW APPLIANCES -->
+
+            <div class="card">
+
+                <h2>Add New Appliances</h2>
+
+                <div id="newAppliances"></div>
+
+                <button onclick="updateAppliances()">
+                    Update Appliances
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

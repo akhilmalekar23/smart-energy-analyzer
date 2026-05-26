@@ -1,0 +1,354 @@
+/* ==============================
+   BODY
+============================== */
+
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #000000,
+        #1c1c1c
+    );
+
+    color: white;
+}
+
+/* ==============================
+   CONTAINER
+============================== */
+
+.container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+/* ==============================
+   HEADINGS
+============================== */
+
+h1 {
+
+    color: #ff2e2e;
+
+    margin-bottom: 30px;
+
+    font-size: 42px;
+}
+
+h2 {
+
+    color: #ffffff;
+
+    margin-bottom: 20px;
+}
+
+h3 {
+
+    color: #ff4d4d;
+
+    margin-top: 25px;
+}
+
+/* ==============================
+   CARD
+============================== */
+
+.card {
+
+    background: rgba(
+        25,
+        25,
+        25,
+        0.95
+    );
+
+    padding: 30px;
+
+    margin-top: 25px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 20px rgba(
+            255,
+            0,
+            0,
+            0.3
+        );
+
+    transition: 0.3s;
+}
+
+.card:hover {
+
+    transform: scale(1.01);
+}
+
+/* ==============================
+   INPUTS
+============================== */
+
+input,
+select {
+
+    width: 90%;
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #2c2c2c;
+
+    color: white;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+}
+
+input::placeholder {
+
+    color: #cccccc;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+button {
+
+    width: 220px;
+
+    padding: 14px;
+
+    margin-top: 20px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #ff2e2e;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    background: #cc0000;
+
+    transform: scale(1.03);
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+
+#navBar {
+
+    margin-bottom: 20px;
+}
+
+#navBar button {
+
+    margin: 5px;
+}
+
+/* ==============================
+   RESULT
+============================== */
+
+#result {
+
+    text-align: left;
+
+    margin-top: 20px;
+
+    line-height: 1.8;
+}
+
+/* ==============================
+   PROFILE DATA
+============================== */
+
+#profileData {
+
+    text-align: left;
+
+    line-height: 1.8;
+}
+
+/* ==============================
+   MEMBER LIST
+============================== */
+
+#memberList {
+
+    margin-top: 15px;
+
+    text-align: left;
+
+    padding-left: 20px;
+}
+
+/* ==============================
+   APPLIANCES
+============================== */
+
+#appliances,
+#newAppliances {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(250px, 1fr)
+        );
+
+    gap: 12px;
+
+    margin-top: 20px;
+
+    text-align: left;
+}
+
+/* ==============================
+   APPLIANCE ITEM
+============================== */
+
+.applianceItem {
+
+    background: #2b2b2b;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.applianceItem:hover {
+
+    background: #3b3b3b;
+}
+
+/* ==============================
+   CHECKBOX
+============================== */
+
+.applianceItem input {
+
+    width: auto;
+
+    margin-right: 10px;
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media screen and (
+    max-width: 768px
+) {
+
+    h1 {
+
+        font-size: 30px;
+    }
+
+    .card {
+
+        padding: 20px;
+    }
+
+    input,
+    select {
+
+        width: 100%;
+    }
+
+    button {
+
+        width: 100%;
+    }
+
+    #appliances,
+    #newAppliances {
+
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==============================
+   HISTORY ITEM
+============================== */
+.historyItem {
+    background: #2b2b2b;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-align: left;
+    border-left: 4px solid #ff2e2e;
+    line-height: 1.6;
+}
+
+/* ==============================
+   APPLIANCE ROW (profile list)
+============================== */
+.applianceRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2b2b2b;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+/* ==============================
+   DELETE BUTTON
+============================== */
+.deleteBtn {
+    width: auto;
+    padding: 4px 10px;
+    margin: 0;
+    font-size: 13px;
+    background: #cc0000;
+    border-radius: 6px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    line-height: 1;
+}
+
+.deleteBtn:hover {
+    background: #ff2e2e;
+    transform: scale(1.1);
+}
